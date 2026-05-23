@@ -1,0 +1,121 @@
+Customer_ID,Channel,Age_Group,Gender,Region,Campaign_Type,Awareness,Interest,Consideration,Intent,Purchase,Revenue,Ad_Spend
+1,Social Media,18-24,Male,North,Brand Awareness,1,1,1,1,1,150,50
+2,Email,25-34,Female,South,Retargeting,1,1,1,1,1,320,30
+3,Paid Ads,35-44,Male,East,Lead Generation,1,1,1,0,0,0,80
+4,Organic Search,18-24,Female,West,SEO,1,1,0,0,0,0,20
+5,Referral,25-34,Male,North,Word of Mouth,1,1,1,1,0,0,10
+6,Social Media,45-54,Female,South,Brand Awareness,1,0,0,0,0,0,50
+7,Email,18-24,Male,East,Newsletter,1,1,1,1,1,210,30
+8,Paid Ads,25-34,Female,West,Retargeting,1,1,1,1,1,450,90
+9,Organic Search,35-44,Male,North,SEO,1,1,1,0,0,0,20
+10,Referral,45-54,Female,South,Word of Mouth,1,1,1,1,1,180,10
+11,Social Media,18-24,Male,East,Brand Awareness,1,1,0,0,0,0,50
+12,Email,25-34,Female,West,Retargeting,1,1,1,1,1,375,30
+13,Paid Ads,35-44,Male,North,Lead Generation,1,1,1,1,0,0,80
+14,Organic Search,18-24,Female,South,SEO,1,0,0,0,0,0,20
+15,Referral,25-34,Male,East,Word of Mouth,1,1,1,0,0,0,10
+16,Social Media,45-54,Female,West,Brand Awareness,1,1,1,1,1,290,50
+17,Email,18-24,Male,North,Newsletter,1,1,1,1,1,195,30
+18,Paid Ads,25-34,Female,South,Retargeting,1,1,0,0,0,0,80
+19,Organic Search,35-44,Male,East,SEO,1,1,1,1,1,410,20
+20,Referral,45-54,Female,West,Word of Mouth,1,1,1,1,0,0,10
+21,Social Media,18-24,Male,North,Brand Awareness,1,1,1,0,0,0,50
+22,Email,25-34,Female,South,Retargeting,1,1,1,1,1,520,30
+23,Paid Ads,35-44,Male,East,Lead Generation,1,0,0,0,0,0,80
+24,Organic Search,18-24,Female,West,SEO,1,1,1,1,1,230,20
+25,Referral,25-34,Male,North,Word of Mouth,1,1,0,0,0,0,10
+26,Social Media,45-54,Female,South,Brand Awareness,1,1,1,1,1,310,50
+27,Email,18-24,Male,East,Newsletter,1,1,1,0,0,0,30
+28,Paid Ads,25-34,Female,West,Retargeting,1,1,1,1,1,480,90
+29,Organic Search,35-44,Male,North,SEO,1,1,1,1,0,0,20
+30,Referral,45-54,Female,South,Word of Mouth,1,1,1,1,1,220,10
+31,Social Media,18-24,Male,East,Brand Awareness,1,0,0,0,0,0,50
+32,Email,25-34,Female,West,Retargeting,1,1,1,1,1,390,30
+33,Paid Ads,35-44,Male,North,Lead Generation,1,1,1,0,0,0,80
+34,Organic Search,18-24,Female,South,SEO,1,1,0,0,0,0,20
+35,Referral,25-34,Male,East,Word of Mouth,1,1,1,1,1,160,10
+36,Social Media,45-54,Female,West,Brand Awareness,1,1,1,1,0,0,50
+37,Email,18-24,Male,North,Newsletter,1,1,1,1,1,275,30
+38,Paid Ads,25-34,Female,South,Retargeting,1,1,1,1,1,560,90
+39,Organic Search,35-44,Male,East,SEO,1,0,0,0,0,0,20
+40,Referral,45-54,Female,West,Word of Mouth,1,1,1,0,0,0,10
+41,Social Media,18-24,Male,North,Brand Awareness,1,1,1,1,1,340,50
+42,Email,25-34,Female,South,Retargeting,1,1,0,0,0,0,30
+43,Paid Ads,35-44,Male,East,Lead Generation,1,1,1,1,1,620,80
+44,Organic Search,18-24,Female,West,SEO,1,1,1,1,0,0,20
+45,Referral,25-34,Male,North,Word of Mouth,1,1,1,1,1,195,10
+46,Social Media,45-54,Female,South,Brand Awareness,1,1,0,0,0,0,50
+47,Email,18-24,Male,East,Newsletter,1,1,1,1,1,305,30
+48,Paid Ads,25-34,Female,West,Retargeting,1,0,0,0,0,0,90
+49,Organic Search,35-44,Male,North,SEO,1,1,1,1,1,440,20
+50,Referral,45-54,Female,South,Word of Mouth,1,1,1,1,0,0,10
+51,Social Media,18-24,Female,East,Brand Awareness,1,1,1,0,0,0,50
+52,Email,25-34,Male,West,Retargeting,1,1,1,1,1,410,30
+53,Paid Ads,35-44,Female,North,Lead Generation,1,1,0,0,0,0,80
+54,Organic Search,45-54,Male,South,SEO,1,1,1,0,0,0,20
+55,Referral,18-24,Female,East,Word of Mouth,1,1,1,1,1,175,10
+56,Social Media,25-34,Male,West,Brand Awareness,1,0,0,0,0,0,50
+57,Email,35-44,Female,North,Newsletter,1,1,1,1,1,490,30
+58,Paid Ads,45-54,Male,South,Retargeting,1,1,1,1,0,0,90
+59,Organic Search,18-24,Female,East,SEO,1,1,1,1,1,260,20
+60,Referral,25-34,Male,West,Word of Mouth,1,1,0,0,0,0,10
+61,Social Media,35-44,Female,North,Brand Awareness,1,1,1,1,1,355,50
+62,Email,45-54,Male,South,Retargeting,1,1,1,0,0,0,30
+63,Paid Ads,18-24,Female,East,Lead Generation,1,1,1,1,1,530,80
+64,Organic Search,25-34,Male,West,SEO,1,0,0,0,0,0,20
+65,Referral,35-44,Female,North,Word of Mouth,1,1,1,1,0,0,10
+66,Social Media,45-54,Male,South,Brand Awareness,1,1,1,0,0,0,50
+67,Email,18-24,Female,East,Newsletter,1,1,1,1,1,285,30
+68,Paid Ads,25-34,Male,West,Retargeting,1,1,0,0,0,0,90
+69,Organic Search,35-44,Female,North,SEO,1,1,1,1,1,395,20
+70,Referral,45-54,Male,South,Word of Mouth,1,1,1,1,1,210,10
+71,Social Media,18-24,Female,East,Brand Awareness,1,1,0,0,0,0,50
+72,Email,25-34,Male,West,Retargeting,1,1,1,1,0,0,30
+73,Paid Ads,35-44,Female,North,Lead Generation,1,1,1,1,1,580,80
+74,Organic Search,45-54,Male,South,SEO,1,1,1,0,0,0,20
+75,Referral,18-24,Female,East,Word of Mouth,1,0,0,0,0,0,10
+76,Social Media,25-34,Male,West,Brand Awareness,1,1,1,1,1,320,50
+77,Email,35-44,Female,North,Newsletter,1,1,1,1,1,455,30
+78,Paid Ads,45-54,Male,South,Retargeting,1,1,1,0,0,0,90
+79,Organic Search,18-24,Female,East,SEO,1,1,0,0,0,0,20
+80,Referral,25-34,Male,West,Word of Mouth,1,1,1,1,1,185,10
+81,Social Media,35-44,Female,North,Brand Awareness,1,1,1,1,0,0,50
+82,Email,45-54,Male,South,Retargeting,1,1,1,1,1,510,30
+83,Paid Ads,18-24,Female,East,Lead Generation,1,0,0,0,0,0,80
+84,Organic Search,25-34,Male,West,SEO,1,1,1,1,1,350,20
+85,Referral,35-44,Female,North,Word of Mouth,1,1,1,0,0,0,10
+86,Social Media,45-54,Male,South,Brand Awareness,1,1,0,0,0,0,50
+87,Email,18-24,Female,East,Newsletter,1,1,1,1,1,330,30
+88,Paid Ads,25-34,Male,West,Retargeting,1,1,1,1,0,0,90
+89,Organic Search,35-44,Female,North,SEO,1,1,1,1,1,470,20
+90,Referral,45-54,Male,South,Word of Mouth,1,1,0,0,0,0,10
+91,Social Media,18-24,Female,East,Brand Awareness,1,1,1,1,1,295,50
+92,Email,25-34,Male,West,Retargeting,1,0,0,0,0,0,30
+93,Paid Ads,35-44,Female,North,Lead Generation,1,1,1,1,1,640,80
+94,Organic Search,45-54,Male,South,SEO,1,1,1,0,0,0,20
+95,Referral,18-24,Female,East,Word of Mouth,1,1,1,1,0,0,10
+96,Social Media,25-34,Male,West,Brand Awareness,1,1,1,0,0,0,50
+97,Email,35-44,Female,North,Newsletter,1,1,1,1,1,420,30
+98,Paid Ads,45-54,Male,South,Retargeting,1,1,0,0,0,0,90
+99,Organic Search,18-24,Female,East,SEO,1,1,1,1,1,280,20
+100,Referral,25-34,Male,West,Word of Mouth,1,1,1,1,1,200,10
+101,Social Media,18-24,Male,North,Brand Awareness,1,1,1,1,1,275,50
+102,Email,25-34,Female,South,Newsletter,1,1,1,1,1,490,30
+103,Paid Ads,35-44,Male,East,Retargeting,1,1,1,0,0,0,90
+104,Organic Search,45-54,Female,West,SEO,1,1,0,0,0,0,20
+105,Referral,18-24,Male,North,Word of Mouth,1,0,0,0,0,0,10
+106,Social Media,25-34,Female,South,Brand Awareness,1,1,1,1,0,0,50
+107,Email,35-44,Male,East,Retargeting,1,1,1,1,1,560,30
+108,Paid Ads,45-54,Female,West,Lead Generation,1,1,1,1,1,430,80
+109,Organic Search,18-24,Male,North,SEO,1,1,1,0,0,0,20
+110,Referral,25-34,Female,South,Word of Mouth,1,1,1,1,1,215,10
+111,Social Media,35-44,Male,East,Brand Awareness,1,0,0,0,0,0,50
+112,Email,45-54,Female,West,Newsletter,1,1,1,1,1,375,30
+113,Paid Ads,18-24,Male,North,Retargeting,1,1,0,0,0,0,90
+114,Organic Search,25-34,Female,South,SEO,1,1,1,1,1,320,20
+115,Referral,35-44,Male,East,Word of Mouth,1,1,1,0,0,0,10
+116,Social Media,45-54,Female,West,Brand Awareness,1,1,1,1,1,410,50
+117,Email,18-24,Male,North,Retargeting,1,1,1,1,0,0,30
+118,Paid Ads,25-34,Female,South,Lead Generation,1,1,1,1,1,590,80
+119,Organic Search,35-44,Male,East,SEO,1,0,0,0,0,0,20
+120,Referral,45-54,Female,West,Word of Mouth,1,1,1,1,1,230,10
